@@ -1,0 +1,21 @@
+[package]
+name = "decorator-anything"
+version = "0.1.0"
+edition = "2024"
+description = "Compose reusable text and skill instructions from explicit recipes"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/saadettinBerber/decorator-anything"
+homepage = "https://github.com/saadettinBerber/decorator-anything"
+keywords = ["cli", "markdown", "template", "skills", "composition"]
+categories = ["command-line-utilities", "text-processing"]
+publish = false
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml_ng = "0.10"
+regex = "1"
+percent-encoding = "2"
+tempfile = "3"
+

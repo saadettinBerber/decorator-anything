@@ -1,0 +1,8 @@
+outputs:
+  - template: template.md
+    output: generated/notes.md
+    slots:
+      body:
+        parts:
+          - path: shared.md
+          - path: workflow.md

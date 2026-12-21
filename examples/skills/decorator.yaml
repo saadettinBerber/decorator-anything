@@ -1,0 +1,23 @@
+groups:
+  shared:
+    - path: shared/communication.md
+      format: skill
+    - path: shared/conversion.md
+      format: skill
+
+outputs:
+  - template: templates/plain.md
+    output: generated/plain/SKILL.md
+    slots:
+      instructions:
+        parts:
+          - group: shared
+          - path: workflows/deliver.md
+  - template: templates/visual.md
+    output: generated/visual/SKILL.md
+    slots:
+      instructions:
+        parts:
+          - group: shared
+          - path: workflows/verify.md
+          - path: workflows/deliver.md
